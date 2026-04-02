@@ -1,4 +1,4 @@
-# Project Title
+# Covid Dataset Analysis
 
 ## Project Overview
 This project is developed using Python and Google Colab to perform data analysis and model implementation.  
